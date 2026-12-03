@@ -1,0 +1,79 @@
+@startuml
+
+entity "Specialties" as Specialties {
+
+* id : INTEGER <<PK>>
+
+--
+
+name : TEXT
+
+}
+
+entity "Doctors" as Doctors {
+
+* id : INTEGER <<PK>>
+
+--
+
+full_name : TEXT
+
+specialty_id : INTEGER <<FK>>
+
+phone : TEXT
+
+}
+
+entity "Patients" as Patients {
+
+* id : INTEGER <<PK>>
+
+--
+
+full_name : TEXT
+
+phone : TEXT
+
+}
+
+entity "Schedules" as Schedules {
+
+* id : INTEGER <<PK>>
+
+--
+
+doctor_id : INTEGER <<FK>>
+
+weekday : INTEGER
+
+start_time : TEXT
+
+end_time : TEXT
+
+}
+
+entity "Appointments" as Appointments {
+
+* id : INTEGER <<PK>>
+
+--
+
+doctor_id : INTEGER <<FK>>
+
+patient_id : INTEGER <<FK>>
+
+appointment_datetime : TEXT
+
+status : TEXT
+
+}
+
+Specialties ||--o{ Doctors
+
+Doctors ||--o{ Schedules
+
+Doctors ||--o{ Appointments
+
+Patients ||--o{ Appointments
+
+@enduml

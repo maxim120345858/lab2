@@ -46,3 +46,10 @@
 
 !\[Диаграмма прецеденов](docs/diagrams/usecase.png)\[span\_10](start\_span)\[span\_10](end\_span)\[span\_11](start\_span)\[span\_12](end\_span)
 
+
+
+
+
+## ER-диаграмма базы данных
+
+![ER-диаграмма](diagrams/database.png)
