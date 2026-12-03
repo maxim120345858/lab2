@@ -8,13 +8,13 @@
 
 README.md — постановка задачи, описание архитектуры и моделирования процессов.
 
-docs/usecase.pml — исходный код Use Case диаграммы (PlantUML).
+docs/diagrams/usecase.pml — исходный код Use Case диаграммы (PlantUML).
 
-docs/usecase.png — изображение Use Case диаграммы.
+docs/diagrams/usecase.png — изображение Use Case диаграммы.
 
-docs/flowchart-booking.jpg — блок-схема процесса записи на приём и отмены записи.
+docs/diagrams/flowchart-booking.jpg — блок-схема процесса записи на приём и отмены записи.
 
-docs/flowchart-reschedule.jpg — блок-схема процесса учёта больничных, отпусков и переносов приёмов.
+docs/diagrams/flowchart-reschedule.jpg — блок-схема процесса учёта больничных, отпусков и переносов приёмов.
 
 Постановка задачи
 
